@@ -1,7 +1,8 @@
 # Biblioteca — Certificación Desarrollador de Agentes de IA (ITBA 2026)
 
 Base documental personal en Markdown: papers, documentación, guías y resúmenes de cada clase.
-Se usa como referencia y contexto para otros proyectos. **Repositorio privado: no difundir.**
+Se usa como referencia y contexto para otros proyectos. Material de estudio de uso personal: cada
+documento conserva los derechos y la licencia de sus autores.
 
 - Para asistentes de IA: ver [CLAUDE.md](CLAUDE.md).
 - [Índice por tema](temas.md) · [Programa y TFI](#programa)
@@ -52,14 +53,12 @@ Se usa como referencia y contexto para otros proyectos. **Repositorio privado: n
 
 ## Usarlo desde otra máquina
 
-1. Clonar: `gh repo clone tigrecapaz-prog/biblioteca-agentes-ia` (o `git clone https://github.com/tigrecapaz-prog/biblioteca-agentes-ia.git`).
+1. Clonar: `git clone https://github.com/tigrecapaz-prog/biblioteca-agentes-ia.git`.
 2. Agregar al `CLAUDE.md` global (`~/.claude/CLAUDE.md`) una línea como:
    `Biblioteca de referencia sobre agentes de IA en <ruta del clon>; empezar por su README.md.`
 3. Actualizar con `git pull`.
 
-En una máquina corporativa conviene autenticarse con un token *fine-grained* de **sólo lectura**
-limitado a este repositorio (GitHub → Settings → Developer settings → Fine-grained tokens), en
-lugar de iniciar sesión con la cuenta completa. Revisá antes la política de tu empresa.
+El repositorio es público: se puede clonar o leer sin autenticarse.
 
 ## Sumar material nuevo
 

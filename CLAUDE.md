@@ -1,8 +1,8 @@
 # Cómo consultar esta biblioteca (para asistentes de IA)
 
 Base documental de la Certificación Desarrollador de Agentes de IA (ITBA 2026): ~140 documentos
-en Markdown (papers, documentación oficial, guías de clase y resúmenes). Material privado: no
-copiar su contenido a repositorios ni servicios públicos.
+en Markdown (papers, documentación oficial, guías de clase y resúmenes). Repositorio público de uso
+personal; cada documento conserva la licencia de sus autores.
 
 ## Cómo buscar sin gastar tokens de más
 
