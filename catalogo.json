@@ -2,251 +2,309 @@
  {
   "archivo": "clase-07/01-rag-lewis-et-al-2020.md",
   "clase": "07",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "01_RAG_Lewis_et_al_2020",
   "origen": "Clase 7/01_RAG_Lewis_et_al_2020.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Paper original de RAG: combinar un retriever denso con un generador para tareas intensivas en conocimiento.",
+  "temas": [
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-07/02-lost-in-the-middle-liu-et-al-2023.md",
   "clase": "07",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "02_Lost_in_the_Middle_Liu_et_al_2023",
   "origen": "Clase 7/02_Lost_in_the_Middle_Liu_et_al_2023.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Lost in the Middle: los LLMs aprovechan peor la información ubicada en el medio de contextos largos.",
+  "temas": [
+   "rag-basico",
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-07/03-langchain-en-clase7.md",
   "clase": "07",
-  "tipo": "",
+  "tipo": "Guía de clase",
   "titulo": "03_LangChain_en_Clase7",
   "origen": "Clase 7/03_LangChain_en_Clase7.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Nota de la clase 7: qué aporta LangChain al pipeline RAG (retrieve, contexto, generación) y qué no.",
+  "temas": [
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-07/04-llamaindex-donde-encaja-en-rag.md",
   "clase": "07",
-  "tipo": "",
+  "tipo": "Guía de clase",
   "titulo": "04_LlamaIndex_donde_encaja_en_RAG",
   "origen": "Clase 7/04_LlamaIndex_donde_encaja_en_RAG.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Nota de la clase 7: dónde encaja LlamaIndex en un sistema RAG centrado en documentos.",
+  "temas": [
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-07/05-seguridad-rag-prompt-injection.md",
   "clase": "07",
-  "tipo": "",
+  "tipo": "Guía de clase",
   "titulo": "05_Seguridad_RAG_Prompt_Injection",
   "origen": "Clase 7/05_Seguridad_RAG_Prompt_Injection.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Nota de la clase 7: prompt injection indirecta en RAG y cómo tratar contenido recuperado no confiable.",
+  "temas": [
+   "rag-basico",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/adaptive-rag-naacl-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Adaptive-RAG_NAACL_2024",
   "origen": "Clase 8/Adaptive-RAG_NAACL_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Adaptive-RAG: elige entre no recuperar, recuperar una vez o multi-paso según la complejidad de la pregunta.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/augmented-sbert-biencoder-vs-crossencoder.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Augmented_SBERT_BiEncoder_vs_CrossEncoder",
   "origen": "Clase 8/Augmented_SBERT_BiEncoder_vs_CrossEncoder.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Augmented SBERT: usa un cross-encoder para etiquetar datos y mejorar bi-encoders; compara ambos enfoques.",
+  "temas": [
+   "rag-avanzado-evaluacion",
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/bge-m3-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "BGE_M3_2024",
   "origen": "Clase 8/BGE_M3_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "BGE-M3: embeddings multilingües que combinan retrieval denso, sparse y multi-vector.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/crag-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "CRAG_2024",
   "origen": "Clase 8/CRAG_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Corrective RAG: un evaluador decide si corregir, descartar o complementar con búsqueda web lo recuperado.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/rag-fusion-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "RAG-Fusion_2024",
   "origen": "Clase 8/RAG-Fusion_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "RAG-Fusion: genera múltiples consultas y fusiona resultados con Reciprocal Rank Fusion.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/rrf-original-sigir-2009.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "RRF_Original_SIGIR_2009",
   "origen": "Clase 8/RRF_Original_SIGIR_2009.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Reciprocal Rank Fusion: método simple para combinar rankings que supera a métodos más complejos.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/rankrag-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "RankRAG_2024",
   "origen": "Clase 8/RankRAG_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "RankRAG (NVIDIA): un mismo LLM afinado para rankear contexto y generar la respuesta.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/self-rag-iclr-2024.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Self-RAG_ICLR_2024",
   "origen": "Clase 8/Self-RAG_ICLR_2024.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Self-RAG: el modelo decide cuándo recuperar y critica sus propias generaciones con tokens de reflexión.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-08/sentence-bert-2019.md",
   "clase": "08",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Sentence_BERT_2019",
   "origen": "Clase 8/Sentence_BERT_2019.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Sentence-BERT: redes siamesas de BERT para embeddings de oraciones eficientes.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/agent-skills-specification.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Documentación",
   "titulo": "Agent_Skills_Specification",
   "origen": "Clase10/Agent_Skills_Specification.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Especificación del formato Agent Skills: estructura de carpetas, SKILL.md y metadata.",
+  "temas": [
+   "agentes-tools",
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/generative-agents.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Generative Agents",
   "origen": "Clase10/Generative Agents.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Generative Agents (Stanford): agentes con memoria, reflexión y planificación que simulan comportamiento humano.",
+  "temas": [
+   "memoria-contexto",
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/longmemeval.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "LONGMEMEVAL",
   "origen": "Clase10/LONGMEMEVAL.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "LongMemEval: benchmark de memoria a largo plazo en asistentes conversacionales.",
+  "temas": [
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/longmemeval-v2.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "LongMemEval-V2",
   "origen": "Clase10/LongMemEval-V2.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "LongMemEval-V2: evaluación de memoria a largo plazo de agentes que acumulan experiencia.",
+  "temas": [
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/lost-in-the-middle.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Lost in the Middle",
   "origen": "Clase10/Lost in the Middle.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Lost in the Middle (versión TACL): degradación con información en el medio de contextos largos.",
+  "temas": [
+   "memoria-contexto",
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-10/memgpt.md",
   "clase": "10",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "MemGPT",
   "origen": "Clase10/MemGPT.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "MemGPT: gestión jerárquica de memoria inspirada en sistemas operativos para superar la ventana de contexto.",
+  "temas": [
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/adam-tauman-kalai-why-llms-hallucinate.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Adam Tauman Kalai - Why LLMs hallucinate",
   "origen": "clase 1/Adam Tauman Kalai - Why LLMs hallucinate.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OpenAI 2025: las alucinaciones surgen porque entrenamiento y evaluación premian adivinar en lugar de admitir incertidumbre.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/attention-interpretability-across-nlp-tasks-vashishth-et-al-2019.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Attention Interpretability Across NLP Tasks (Vashishth et al 2019)",
   "origen": "clase 1/Attention Interpretability Across NLP Tasks (Vashishth et al 2019).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Analiza en qué tareas de NLP los pesos de atención sirven como explicación y en cuáles no.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/attention-is-all-you-need-vaswani-et-al-2017.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Attention is All You Need (Vaswani et al 2017)",
   "origen": "clase 1/Attention is All You Need (Vaswani et al 2017).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Paper fundacional del Transformer: self-attention, multi-head attention y encoder-decoder sin recurrencia.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/attention-is-not-not-explanation-wiegreffe-pinter-2019.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Attention is not not Explanation (Wiegreffe & Pinter 2019)",
   "origen": "clase 1/Attention is not not Explanation (Wiegreffe & Pinter 2019).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Respuesta crítica al debate sobre si la atención explica las predicciones; propone tests de validez.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/bert-pre-training-of-deep-bidirectional-transformers-devlin-et-al-2019.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "BERT - Pre-training of Deep Bidirectional Transformers (Devlin et al 2019)",
   "origen": "clase 1/BERT - Pre-training of Deep Bidirectional Transformers (Devlin et al 2019).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "BERT: pre-entrenamiento bidireccional con masked language modeling, base de muchos modelos de embeddings.",
+  "temas": [
+   "fundamentos-llm",
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
@@ -255,708 +313,872 @@
   "tipo": "Guía de clase",
   "titulo": "Clase_01_Fundamentos_IA_Generativa_y_Tokenomics",
   "origen": "clase 1/Clase_01_Fundamentos_IA_Generativa_y_Tokenomics.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía oficial de la clase 1: qué hace un LLM, tokens, Transformer, ecosistema de modelos y tokenomics (costos y ROI).",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/elephant-in-the-interpretability-room-attention-vs-saliency-bastings-filippova-2020.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Elephant in the Interpretability Room - Attention vs Saliency (Bastings & Filippova 2020)",
   "origen": "clase 1/Elephant in the Interpretability Room - Attention vs Saliency (Bastings & Filippova 2020).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Argumenta que para explicar modelos conviene usar métodos de saliencia en lugar de pesos de atención.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/gpt-3-language-models-are-few-shot-learners-brown-et-al-2020.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "GPT-3 - Language Models are Few-Shot Learners (Brown et al 2020)",
   "origen": "clase 1/GPT-3 - Language Models are Few-Shot Learners (Brown et al 2020).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "GPT-3 (175B): aprendizaje few-shot en contexto sin fine-tuning y efecto de la escala.",
+  "temas": [
+   "fundamentos-llm",
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/mit-lecture-6-s897-transformers-lec8.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Slides",
   "titulo": "MIT Lecture 6.S897 - Transformers (lec8)",
   "origen": "clase 1/MIT Lecture 6.S897 - Transformers (lec8).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Clase MIT sobre NLP clínico: de métodos clásicos a redes neuronales y Transformers.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/multiscale-visualization-of-attention-bertviz-jesse-vig-acl-2019.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Multiscale Visualization of Attention - BertViz (Jesse Vig ACL 2019)",
   "origen": "clase 1/Multiscale Visualization of Attention - BertViz (Jesse Vig ACL 2019).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "BertViz: herramienta para visualizar la atención de Transformers a nivel de modelo, cabeza y neurona.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/scaling-laws-for-neural-language-models-kaplan-et-al-2020.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Scaling Laws for Neural Language Models (Kaplan et al 2020)",
   "origen": "clase 1/Scaling Laws for Neural Language Models (Kaplan et al 2020).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Leyes de escala: cómo la pérdida mejora con parámetros, datos y cómputo siguiendo leyes de potencia.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/transformer-slides-14-deck.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "Slides",
   "titulo": "Transformer Slides 14+ (Deck)",
   "origen": "clase 1/Transformer Slides 14+ (Deck).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Slides (UCSB) del paradigma encoder-decoder, seq2seq y arquitectura Transformer paso a paso.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/herramientas-tiktoken-openai-tokenizer.md",
   "clase": "01",
-  "tipo": "Herramientas",
+  "tipo": "Herramienta",
   "titulo": "tiktoken - OpenAI Tokenizer",
   "origen": "clase 1/[Herramientas] tiktoken - OpenAI Tokenizer.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "tiktoken: tokenizador de OpenAI para contar tokens y estimar costos antes de llamar a la API.",
+  "temas": [
+   "fundamentos-llm",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-01/head-view-distilbert.md",
   "clase": "01",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "head_view_distilbert",
   "origen": "clase 1/head_view_distilbert.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "README de BertViz: instalación y uso de head view, model view y neuron view en Jupyter/Colab.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversations.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversations",
   "origen": "clase 12/AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversations.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "AutoGen (Microsoft): framework de agentes conversables que colaboran mediante conversación.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/iclr-2025-mixture-of-agents-enhances-large-language-model-capabilities-paper-conference.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "ICLR-2025-mixture-of-agents-enhances-large-language-model-capabilities-Paper-Conference",
   "origen": "clase 12/ICLR-2025-mixture-of-agents-enhances-large-language-model-capabilities-Paper-Conference.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Mixture-of-Agents: capas de LLMs que refinan las respuestas de la capa anterior.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/improving-factuality-and-reasoning-in-language-models-through-multiagent-debate.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
   "origen": "clase 12/Improving Factuality and Reasoning in Language Models through Multiagent Debate.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Debate multiagente: varias instancias debaten para mejorar factualidad y razonamiento.",
+  "temas": [
+   "multiagente",
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/large-language-model-based-multi-agents-a-survey-of-progress-and-challenges.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Large Language Model Based Multi-agents A Survey of Progress and Challenges",
   "origen": "clase 12/Large Language Model Based Multi-agents A Survey of Progress and Challenges.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Survey de sistemas multiagente basados en LLMs: perfiles, comunicación, aplicaciones y desafíos.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks-microsoft.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Magentic-One A Generalist Multi-Agent System for Solving Complex Tasks (Microsoft)",
   "origen": "clase 12/Magentic-One A Generalist Multi-Agent System for Solving Complex Tasks (Microsoft).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Magentic-One (Microsoft): orquestador más agentes especializados (web, archivos, código).",
+  "temas": [
+   "multiagente",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/metagpt-meta-programming-for-a-multi-agent-collaborative-framework.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "MetaGPT Meta Programming for a Multi-Agent Collaborative Framework",
   "origen": "clase 12/MetaGPT Meta Programming for a Multi-Agent Collaborative Framework.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "MetaGPT: roles y SOPs de una empresa de software codificados en un equipo multiagente.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-12/neurips-2025-why-do-multi-agent-llm-systems-fail-paper-datasets-and-benchmarks-track.md",
   "clase": "12",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "NeurIPS-2025-why-do-multi-agent-llm-systems-fail-Paper-Datasets_and_Benchmarks_Track",
   "origen": "clase 12/NeurIPS-2025-why-do-multi-agent-llm-systems-fail-Paper-Datasets_and_Benchmarks_Track.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Por qué fallan los sistemas multiagente: taxonomía MAST de modos de falla.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/building-hexagonal-architectures-on-aws.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Guía",
   "titulo": "Building Hexagonal Architectures on AWS",
   "origen": "clase 14/Building Hexagonal Architectures on AWS.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "AWS Prescriptive Guidance: arquitectura hexagonal (puertos y adaptadores) aplicada en AWS.",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/deployment-with-docker.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Slides",
   "titulo": "Deployment with Docker",
   "origen": "clase 14/Deployment with Docker.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Slides de despliegue con Docker: imágenes, contenedores, Dockerfile y compose.",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/fastapi-unleashing-the-force-of-apis.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Libro",
   "titulo": "FastAPI_Unleashing the Force of APIs",
   "origen": "clase 14/FastAPI_Unleashing the Force of APIs.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Curso/libro de FastAPI: rutas, Pydantic, async, dependencias, auth, tests y despliegue.",
+  "temas": [
+   "despliegue-apis",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/graph-based-agentic-ai-with-langgraph.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Graph-Based Agentic AI with LangGraph",
   "origen": "clase 14/Graph-Based Agentic AI with LangGraph.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "LangGraph para procesos de negocio largos y con estado modelados como grafos.",
+  "temas": [
+   "orquestacion-hitl",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/learn-streamlit.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Tutorial",
   "titulo": "Learn Streamlit",
   "origen": "clase 14/Learn Streamlit.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Tutorial de Streamlit: más de 20 apps CRUD y con base de datos.",
+  "temas": [
+   "despliegue-apis",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/lecture04-tddd97.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Slides",
   "titulo": "Lecture04_TDDD97",
   "origen": "clase 14/Lecture04_TDDD97.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Comunicación cliente-servidor: Ajax, WebSockets y JSON (Linköping University).",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/owasp-sg-6-sep-2023-the-new-owasp-top-10-api-security-2023.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Slides",
   "titulo": "OWASP_SG_6_Sep_2023_The_new_OWASP_Top_10_API_Security_2023",
   "origen": "clase 14/OWASP_SG_6_Sep_2023_The_new_OWASP_Top_10_API_Security_2023.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OWASP API Security Top 10 2023: riesgos principales de APIs y mitigaciones.",
+  "temas": [
+   "despliegue-apis",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/una-arquitectura-hibrida-extensible-para-sistemas-ia-ready.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Una arquitectura híbrida extensible para sistemas IA-Ready",
   "origen": "clase 14/Una arquitectura híbrida extensible para sistemas IA-Ready.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "CACIC 2025: arquitectura híbrida extensible para integrar componentes de IA en sistemas existentes.",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/docker-cheat-sheet.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Referencia",
   "titulo": "docker-cheat-sheet",
   "origen": "clase 14/docker-cheat-sheet.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Cheat sheet de comandos Docker (build, run, images, volumes, network, compose).",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/entornos-y-contenedores-1.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Apunte",
   "titulo": "entornos_y_contenedores-1",
   "origen": "clase 14/entornos_y_contenedores-1.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Apunte UOC (en español): entornos virtuales y contenedores.",
+  "temas": [
+   "despliegue-apis",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/rfc9110.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Estándar",
   "titulo": "rfc9110",
   "origen": "clase 14/rfc9110.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "RFC 9110 HTTP Semantics: métodos, códigos de estado, headers y negociación de contenido.",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-14/rfc9457.md",
   "clase": "14",
-  "tipo": "",
+  "tipo": "Estándar",
   "titulo": "rfc9457",
   "origen": "clase 14/rfc9457.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "RFC 9457 Problem Details: formato estándar de errores en APIs HTTP (application/problem+json).",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/chain-of-thought-prompting-wei-et-al-2022.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Chain-of-Thought Prompting (Wei et al 2022)",
   "origen": "clase 2/Chain-of-Thought Prompting (Wei et al 2022).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Chain-of-Thought: ejemplos con razonamiento paso a paso mejoran tareas aritméticas y lógicas en modelos grandes.",
+  "temas": [
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/constitutional-ai-anthropic-2022.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Constitutional AI - Anthropic (2022)",
   "origen": "clase 2/Constitutional AI - Anthropic (2022).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Constitutional AI (Anthropic): alineación con principios escritos y feedback de IA (RLAIF) en lugar de etiquetas humanas.",
+  "temas": [
+   "seguridad-guardrails",
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/documentacion-openai-prompt-engineering.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Documentación",
   "titulo": "Documentación OpenAI Prompt Engineering",
   "origen": "clase 2/Documentación OpenAI Prompt Engineering.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía oficial de OpenAI de prompt engineering: instrucciones, roles, few-shot, formato y buenas prácticas.",
+  "temas": [
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/guardrailsia-readme.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "GuardrailsIA_Readme",
   "origen": "clase 2/GuardrailsIA_Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guardrails AI: framework Python para validar entradas y salidas de LLMs con validadores y salida estructurada.",
+  "temas": [
+   "seguridad-guardrails",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/nvidia-nemo-guardrails-readme.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "NVIDIA-NeMo_Guardrails_Readme",
   "origen": "clase 2/NVIDIA-NeMo_Guardrails_Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "NeMo Guardrails (NVIDIA): rails programables con Colang para controlar diálogo, temas y seguridad.",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/nemo-guardrails-toolkit.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "NeMo Guardrails_Toolkit",
   "origen": "clase 2/NeMo Guardrails_Toolkit.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Paper de NeMo Guardrails: arquitectura de rails de entrada, diálogo y salida para apps LLM seguras.",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/owasp-top-10-for-agentic-applications-2026-12-6-1.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Estándar",
   "titulo": "OWASP-Top-10-for-Agentic-Applications-2026-12.6-1",
   "origen": "clase 2/OWASP-Top-10-for-Agentic-Applications-2026-12.6-1.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OWASP Top 10 para aplicaciones agénticas 2026: riesgos de agentes (goal hijack, abuso de tools, memoria) y mitigaciones.",
+  "temas": [
+   "seguridad-guardrails",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/pipe-prompt-injection-primer-for-engineers-readme.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "PIPE - Prompt Injection Primer for Engineers_Readme",
   "origen": "clase 2/PIPE - Prompt Injection Primer for Engineers_Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "PIPE: guía para ingenieros sobre cuándo preocuparse por prompt injection, ataques y defensas.",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/pydantic-models.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Documentación",
   "titulo": "Pydantic_Models",
   "origen": "clase 2/Pydantic_Models.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Adaptación en español de la doc de modelos Pydantic: validación, tipos y serialización para structured output.",
+  "temas": [
+   "python-apis-entorno",
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/rebuff-protectai-readme.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "Rebuff (ProtectAI)_Readme",
   "origen": "clase 2/Rebuff (ProtectAI)_Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Rebuff: detector de prompt injection multicapa (heurísticas, LLM, vectores y canary tokens).",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/tree-of-thoughts-yao-et-al-2023.md",
   "clase": "02",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Tree of Thoughts (Yao et al 2023)",
   "origen": "clase 2/Tree of Thoughts (Yao et al 2023).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Tree of Thoughts: razonamiento como búsqueda en árbol (BFS/DFS) con evaluación de estados intermedios.",
+  "temas": [
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/seguridad-de-llms-prompt-injection-blog.md",
   "clase": "02",
-  "tipo": "Seguridad de LLMs",
+  "tipo": "Artículo",
   "titulo": "Prompt Injection Blog",
   "origen": "clase 2/[Seguridad de LLMs] Prompt Injection Blog.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Simon Willison: qué es lo peor que puede pasar con prompt injection (exfiltración, agentes con tools). Texto vía OCR.",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-02/tutoriales-interactivos-real-python-async-io-in-python.md",
   "clase": "02",
-  "tipo": "Tutoriales Interactivos",
+  "tipo": "Tutorial",
   "titulo": "Real Python Async IO in Python",
   "origen": "clase 2/[Tutoriales Interactivos] Real Python Async IO in Python.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Real Python: asyncio paso a paso (coroutines, event loop, tasks, gather, colas). Texto vía OCR.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/best-practices-y-seguridad-12-factor-app-environment-config.md",
   "clase": "03",
-  "tipo": "Best Practices y Seguridad",
+  "tipo": "Documentación",
   "titulo": "12-Factor App Environment Config",
   "origen": "clase 3/[Best Practices y Seguridad] 12-Factor App Environment Config.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "La aplicación Doce Factor (en español): configuración por entorno, dependencias, procesos y despliegue.",
+  "temas": [
+   "python-apis-entorno",
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/best-practices-y-seguridad-owasp-prompt-injection.md",
   "clase": "03",
-  "tipo": "Best Practices y Seguridad",
+  "tipo": "Estándar",
   "titulo": "OWASP Prompt Injection",
   "origen": "clase 3/[Best Practices y Seguridad] OWASP Prompt Injection.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OWASP LLM01:2025 Prompt Injection: tipos directo/indirecto, escenarios de ataque y mitigaciones. Texto vía OCR.",
+  "temas": [
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/documentacion-oficial-anthropic-python-sdk.md",
   "clase": "03",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "Anthropic Python SDK",
   "origen": "clase 3/[Documentación Oficial] Anthropic Python SDK.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "SDK Python de Anthropic: instalación, mensajes, streaming, async y manejo de errores con Claude.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/documentacion-oficial-asyncio-asynchronous-i-o.md",
   "clase": "03",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "asyncio - Asynchronous I_O",
   "origen": "clase 3/[Documentación Oficial] asyncio - Asynchronous I_O.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "HOWTO conceptual de asyncio adaptado para estudio: event loop, coroutines, tasks y await.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/documentacion-oficial-python-dotenv-documentation.md",
   "clase": "03",
-  "tipo": "Documentación Oficial",
+  "tipo": "README",
   "titulo": "python-dotenv Documentation",
   "origen": "clase 3/[Documentación Oficial] python-dotenv Documentation.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "python-dotenv: cargar variables de entorno desde .env para manejar credenciales de forma segura.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/herramientas-openai-token-counter.md",
   "clase": "03",
-  "tipo": "Herramientas",
+  "tipo": "Documentación",
   "titulo": "OpenAI Token Counter",
   "origen": "clase 3/[Herramientas] OpenAI Token Counter.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OpenAI: contar tokens de entrada antes de enviar un request para estimar costos y límites de contexto.",
+  "temas": [
+   "fundamentos-llm",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/herramientas-vs-code-ide-recomendado-agents.md",
   "clase": "03",
-  "tipo": "Herramientas",
+  "tipo": "Tutorial",
   "titulo": "VS Code IDE Recomendado_Agents",
   "origen": "clase 3/[Herramientas] VS Code IDE Recomendado_Agents.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Tutorial de VS Code para trabajar con agentes (local, plan, background, cloud) construyendo una app.",
+  "temas": [
+   "python-apis-entorno",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/herramientas-visual-studio-code-ide-recomendado-settings.md",
   "clase": "03",
-  "tipo": "Herramientas",
+  "tipo": "Documentación",
   "titulo": "Visual Studio Code IDE Recomendado Settings",
   "origen": "clase 3/[Herramientas] Visual Studio Code IDE Recomendado Settings.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Instalación y configuración inicial de Visual Studio Code.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-03/proveedor-alternativo-gemini-api-sdk-python-completo.md",
   "clase": "03",
-  "tipo": "Proveedor Alternativo",
+  "tipo": "Documentación",
   "titulo": "Gemini API - SDK Python Completo",
   "origen": "clase 3/[Proveedor Alternativo] Gemini API - SDK Python Completo.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "SDK google-genai para usar Gemini desde Python: generación, streaming, chat y structured output.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/automate-ai-embedding-with-pgai-vectorizer.md",
   "clase": "04",
-  "tipo": "",
+  "tipo": "Artículo",
   "titulo": "Automate AI embedding with pgai Vectorizer",
   "origen": "clase 4/Automate AI embedding with pgai Vectorizer.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "pgai Vectorizer: generar y mantener embeddings automáticamente dentro de PostgreSQL.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/documentacion-oficial-ollama-github-repository-readme.md",
   "clase": "04",
-  "tipo": "Documentación Oficial",
+  "tipo": "README",
   "titulo": "Ollama GitHub Repository-Readme",
   "origen": "clase 4/[Documentación Oficial] Ollama GitHub Repository-Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "README de Ollama: instalación, CLI, Modelfile, API REST y librerías cliente.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/documentacion-oficial-ollama-model-library.md",
   "clase": "04",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "Ollama Model Library",
   "origen": "clase 4/[Documentación Oficial] Ollama Model Library.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Catálogo de modelos disponibles en Ollama (Llama, Mistral, Qwen, Gemma, embeddings, etc.).",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/documentacion-oficial-ollama-official-website.md",
   "clase": "04",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "Ollama Official Website",
   "origen": "clase 4/[Documentación Oficial] Ollama Official Website.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Sitio oficial de Ollama: qué es, plataformas soportadas y uso básico de modelos locales.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/documentacion-oficial-openai-chat-api-quickstart.md",
   "clase": "04",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "OpenAI Chat API_Quickstart",
   "origen": "clase 4/[Documentación Oficial] OpenAI Chat API_Quickstart.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Quickstart de la API de OpenAI: primera llamada, Responses/Chat API y API compatible usada por Ollama.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/herramientas-ollama-python-library.md",
   "clase": "04",
-  "tipo": "Herramientas",
+  "tipo": "README",
   "titulo": "Ollama Python Library",
   "origen": "clase 4/[Herramientas] Ollama Python Library.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Librería ollama-python: chat, generate, streaming, embeddings y cliente async contra modelos locales.",
+  "temas": [
+   "modelos-locales",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/modelos-disponibles-hugging-face-models-hub.md",
   "clase": "04",
-  "tipo": "Modelos Disponibles",
+  "tipo": "Documentación",
   "titulo": "Hugging Face Models Hub",
   "origen": "clase 4/[Modelos Disponibles] Hugging Face Models Hub.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Hugging Face Models Hub: buscar, descargar y evaluar modelos open source.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/modelos-disponibles-open-llm-leaderboard.md",
   "clase": "04",
-  "tipo": "Modelos Disponibles",
+  "tipo": "Documentación",
   "titulo": "Open LLM Leaderboard",
   "origen": "clase 4/[Modelos Disponibles] Open LLM Leaderboard.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Open LLM Leaderboard: ranking de modelos abiertos y benchmarks usados para compararlos.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/referencia-cuantizacion-de-modelos-gguf-y-llama-cpp.md",
   "clase": "04",
-  "tipo": "Referencia",
+  "tipo": "Documentación",
   "titulo": "Cuantizacion de Modelos - GGUF y llama.cpp",
   "origen": "clase 4/[Referencia] Cuantizacion de Modelos - GGUF y llama.cpp.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Cuantización de modelos con GGUF y llama.cpp: niveles Q4/Q5/Q8, memoria y calidad.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/tutoriales-y-guaas-ollama-blog.md",
   "clase": "04",
-  "tipo": "Tutoriales y Guáas",
+  "tipo": "Artículo",
   "titulo": "Ollama Blog",
   "origen": "clase 4/[Tutoriales y Guáas] Ollama Blog.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Blog de Ollama: novedades, tool calling, structured outputs y guías de uso.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/cognizant-ai-lab-neuro-san-studio-readme.md",
   "clase": "04",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "cognizant-ai-lab_neuro-san-studio_Readme",
   "origen": "clase 4/cognizant-ai-lab_neuro-san-studio_Readme.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "neuro-san studio (Cognizant): framework para redes multiagente definidas declarativamente.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-04/timesacle-pgai.md",
   "clase": "04",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "timesacle_pgai",
   "origen": "clase 4/timesacle_pgai.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "pgai (Timescale): RAG y embeddings dentro de PostgreSQL con pgvector.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-chromadb-docs.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "ChromaDB Docs",
   "origen": "clase 5/[Documentación Oficial] ChromaDB Docs.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Documentación de ChromaDB: colecciones, embeddings, consultas y despliegue.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-cohere-embeddings-api.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "Cohere Embeddings API",
   "origen": "clase 5/[Documentación Oficial] Cohere Embeddings API.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Embeddings de Cohere: tipos de input, multilingüe, compresión y búsqueda semántica.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-faiss-facebook-ai.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "FAISS - Facebook AI",
   "origen": "clase 5/[Documentación Oficial] FAISS - Facebook AI.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Documentación de FAISS: índices (Flat, IVF, HNSW, PQ) y API C++/Python.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-openai-embeddings.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "OpenAI Embeddings",
   "origen": "clase 5/[Documentación Oficial] OpenAI Embeddings.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Embeddings de OpenAI: modelos, dimensiones, casos de uso (búsqueda, clustering) y distancia coseno.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-pinecone-vector-db.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "Documentación",
   "titulo": "Pinecone Vector DB",
   "origen": "clase 5/[Documentación Oficial] Pinecone Vector DB.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Documentación de Pinecone: índices, namespaces, upsert, búsqueda híbrida y reranking.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/documentacion-oficial-sentence-transformers.md",
   "clase": "05",
-  "tipo": "Documentación Oficial",
+  "tipo": "README",
   "titulo": "Sentence Transformers",
   "origen": "clase 5/[Documentación Oficial] Sentence Transformers.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Sentence Transformers: embeddings locales, bi-encoders, cross-encoders y fine-tuning.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/herramientas-y-librerias-chromadb-vector-store-lite.md",
   "clase": "05",
-  "tipo": "Herramientas y Librerías",
+  "tipo": "README",
   "titulo": "ChromaDB - Vector Store Lite",
   "origen": "clase 5/[Herramientas y Librerías] ChromaDB - Vector Store Lite.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "README de Chroma: instalación y uso mínimo como vector store embebido.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/herramientas-y-librerias-faiss-busqueda-vectorial.md",
   "clase": "05",
-  "tipo": "Herramientas y Librerías",
+  "tipo": "README",
   "titulo": "FAISS - Búsqueda Vectorial",
   "origen": "clase 5/[Herramientas y Librerías] FAISS - Búsqueda Vectorial.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "README de FAISS: búsqueda de similitud y clustering de vectores densos, CPU/GPU.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-05/herramientas-y-librerias-langchain.md",
   "clase": "05",
-  "tipo": "Herramientas y Librerías",
+  "tipo": "Documentación",
   "titulo": "LangChain",
   "origen": "clase 5/[Herramientas y Librerías] LangChain.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Documentación extensa de LangChain: agentes, modelos, tools, retrievers, loaders y splitters.",
+  "temas": [
+   "rag-basico",
+   "agentes-tools",
+   "python-apis-entorno"
+  ],
   "tambien_en": [
    "07"
   ]
@@ -964,11 +1186,13 @@
  {
   "archivo": "clase-05/herramientas-y-librerias-llamaindex-rag.md",
   "clase": "05",
-  "tipo": "Herramientas y Librerías",
+  "tipo": "Documentación",
   "titulo": "LlamaIndex (RAG)",
   "origen": "clase 5/[Herramientas y Librerías] LlamaIndex (RAG).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Documentación extensa de LlamaIndex/LlamaCloud: LlamaParse, indexación y RAG sobre documentos.",
+  "temas": [
+   "rag-basico"
+  ],
   "tambien_en": [
    "07"
   ]
@@ -976,11 +1200,14 @@
  {
   "archivo": "clase-05/herramientas-mteb-leaderboard-benchmark-de-modelos-de-embeddings.md",
   "clase": "05",
-  "tipo": "Herramientas",
+  "tipo": "Herramienta",
   "titulo": "MTEB Leaderboard - Benchmark de Modelos de Embeddings",
   "origen": "clase 5/[Herramientas] MTEB Leaderboard - Benchmark de Modelos de Embeddings.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "MTEB: benchmark para comparar modelos de embeddings en retrieval, clasificación y similitud.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
@@ -989,128 +1216,156 @@
   "tipo": "Guía de clase",
   "titulo": "clase05",
   "origen": "clase 5/clase05.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía oficial de la clase 5: embeddings, similitud, estrategias de chunking, metadata y Retriever con Qdrant Local Mode.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/benchmarking-nearest-neighbors.md",
   "clase": "06",
-  "tipo": "",
+  "tipo": "README",
   "titulo": "Benchmarking nearest neighbors",
   "origen": "clase 6/Benchmarking nearest neighbors.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "ann-benchmarks: comparación de librerías de búsqueda aproximada de vecinos (recall vs. velocidad).",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/busqueda-y-filtros-chroma-query-get-y-filtros.md",
   "clase": "06",
-  "tipo": "Búsqueda y Filtros",
+  "tipo": "Documentación",
   "titulo": "Chroma - query, get y filtros",
   "origen": "clase 6/[Búsqueda y Filtros] Chroma - query, get y filtros.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Chroma: query y get sobre colecciones, include, n_results y filtros.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/busqueda-y-filtros-chroma-cookbook-filtros-por-metadata.md",
   "clase": "06",
-  "tipo": "Búsqueda y Filtros",
+  "tipo": "Documentación",
   "titulo": "Chroma Cookbook - filtros por metadata",
   "origen": "clase 6/[Búsqueda y Filtros] Chroma Cookbook - filtros por metadata.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Chroma Cookbook: filtros por metadata (where) y por contenido (where_document).",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/evaluacion-del-retriever-beir-benchmark-para-retrieval.md",
   "clase": "06",
-  "tipo": "Evaluación del Retriever",
+  "tipo": "Paper",
   "titulo": "BEIR - benchmark para retrieval",
   "origen": "clase 6/[Evaluación del Retriever] BEIR - benchmark para retrieval.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "BEIR: benchmark heterogéneo para evaluar modelos de retrieval zero-shot.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/evaluacion-del-retriever-stanford-ir-precision-recall-y-metricas-de-ranking.md",
   "clase": "06",
-  "tipo": "Evaluación del Retriever",
+  "tipo": "Slides",
   "titulo": "Stanford IR - Precision, Recall y métricas de ranking",
   "origen": "clase 6/[Evaluación del Retriever] Stanford IR - Precision, Recall y métricas de ranking.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Stanford CS276: precision, recall, MAP, NDCG y métricas de ranking para evaluar búsqueda.",
+  "temas": [
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/herramientas-production-elasticsearch-dense-vector-search.md",
   "clase": "06",
-  "tipo": "Herramientas Production",
+  "tipo": "Documentación",
   "titulo": "Elasticsearch Dense Vector Search",
   "origen": "clase 6/[Herramientas Production] Elasticsearch Dense Vector Search.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Elasticsearch dense_vector: almacenamiento de vectores y búsqueda kNN.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/herramientas-production-milvus-open-source-cloud.md",
   "clase": "06",
-  "tipo": "Herramientas Production",
+  "tipo": "README",
   "titulo": "Milvus - Open Source Cloud",
   "origen": "clase 6/[Herramientas Production] Milvus - Open Source Cloud.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Milvus: base vectorial distribuida de alto rendimiento para producción.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/herramientas-production-qdrant-rust-vector-db.md",
   "clase": "06",
-  "tipo": "Herramientas Production",
+  "tipo": "README",
   "titulo": "Qdrant - Rust Vector DB",
   "origen": "clase 6/[Herramientas Production] Qdrant - Rust Vector DB.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Qdrant: motor de búsqueda vectorial en Rust con payloads, filtros y API.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/herramientas-production-weaviate-enterprise-vectordb.md",
   "clase": "06",
-  "tipo": "Herramientas Production",
+  "tipo": "README",
   "titulo": "Weaviate - Enterprise VectorDB",
   "origen": "clase 6/[Herramientas Production] Weaviate - Enterprise VectorDB.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Weaviate: base vectorial cloud-native con búsqueda semántica e híbrida.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/pipeline-de-ingesta-chroma-agregar-documentos-y-metadata.md",
   "clase": "06",
-  "tipo": "Pipeline de Ingesta",
+  "tipo": "Documentación",
   "titulo": "Chroma - agregar documentos y metadata",
   "origen": "clase 6/[Pipeline de Ingesta] Chroma - agregar documentos y metadata.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Chroma: agregar documentos, ids, embeddings y metadata a colecciones.",
+  "temas": [
+   "embeddings-vectorstores"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/pipeline-de-ingesta-pypdfloader-carga-de-documentos-pdf.md",
   "clase": "06",
-  "tipo": "Pipeline de Ingesta",
+  "tipo": "Documentación",
   "titulo": "PyPDFLoader - carga de documentos PDF",
   "origen": "clase 6/[Pipeline de Ingesta] PyPDFLoader - carga de documentos PDF.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "PyPDFLoader de LangChain: cargar y parsear PDFs para ingesta.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-06/pipeline-de-ingesta-recursivecharactertextsplitter-chunking.md",
   "clase": "06",
-  "tipo": "Pipeline de Ingesta",
+  "tipo": "Documentación",
   "titulo": "RecursiveCharacterTextSplitter - chunking",
   "origen": "clase 6/[Pipeline de Ingesta] RecursiveCharacterTextSplitter - chunking.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "RecursiveCharacterTextSplitter de LangChain: chunking recursivo por separadores, tamaño y solapamiento.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-basico"
+  ],
   "tambien_en": []
  },
  {
@@ -1119,158 +1374,201 @@
   "tipo": "Guía de clase",
   "titulo": "clase06",
   "origen": "clase 6/clase06.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía oficial de la clase 6: evaluar el retriever (golden set, recall@k, MRR), diagnosticar y mejorar con Qdrant.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/ai-agents-push-humans-out-of-the-loop-2026.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "AI Agents Push Humans Out of the Loop (2026)",
   "origen": "clase11/clase11/AI Agents Push Humans Out of the Loop (2026).md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Hugging Face: cómo los agentes autónomos erosionan la supervisión humana y qué riesgos trae.",
+  "temas": [
+   "orquestacion-hitl",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/do-user-authored-permission-policies-improve.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Do User-Authored Permission Policies Improve",
   "origen": "clase11/clase11/Do User-Authored Permission Policies Improve.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "¿Las políticas de permisos escritas por usuarios protegen contra la extralimitación de agentes?",
+  "temas": [
+   "orquestacion-hitl",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/documentacion-langgraph-guia-lectura.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Guía de clase",
   "titulo": "Documentacion_LangGraph_Guia_lectura",
   "origen": "clase11/clase11/Documentacion_LangGraph_Guia_lectura.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía de lectura de la documentación de LangGraph: StateGraph, persistencia, interrupts y HITL.",
+  "temas": [
+   "orquestacion-hitl",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/foundations-of-multi-paradigm-modelling.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Libro",
   "titulo": "Foundations of Multi-Paradigm Modelling",
   "origen": "clase11/clase11/Foundations of Multi-Paradigm Modelling.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Libro: Foundations of Multi-Paradigm Modelling for Cyber-Physical Systems (incluye statecharts y formalismos).",
+  "temas": [
+   "orquestacion-hitl"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/loopjacking-hijacking-human-in-the-loop.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Loopjacking_Hijacking Human-in-the-Loop",
   "origen": "clase11/clase11/Loopjacking_Hijacking Human-in-the-Loop.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Loopjacking: ataques que manipulan la aprobación humana para que el agente ejecute acciones peligrosas.",
+  "temas": [
+   "orquestacion-hitl",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/statecharts-van-mierlo-y-vangheluwe.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Statecharts - Van Mierlo y Vangheluwe",
   "origen": "clase11/clase11/Statecharts - Van Mierlo y Vangheluwe.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Capítulo sobre statecharts para modelar, simular y sintetizar sistemas reactivos y temporizados.",
+  "temas": [
+   "orquestacion-hitl"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/statecharts-a-visual-formalism-for-complex.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "Statecharts_A Visual Formalism for Complex",
   "origen": "clase11/clase11/Statecharts_A Visual Formalism for Complex.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Harel 1987: paper original de statecharts (jerarquía, concurrencia y comunicación de estados). Texto vía OCR.",
+  "temas": [
+   "orquestacion-hitl"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/making-retries-safe-with-idempotent-apis-malcolm-featonby.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Artículo",
   "titulo": "making-retries-safe-with-idempotent-apis-malcolm-featonby",
   "origen": "clase11/clase11/making-retries-safe-with-idempotent-apis-malcolm-featonby.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Amazon Builders' Library: reintentos seguros con APIs idempotentes (tokens de idempotencia).",
+  "temas": [
+   "orquestacion-hitl",
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-11/sagas.md",
   "clase": "11",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "sagas",
   "origen": "clase11/clase11/sagas.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Sagas (1987): transacciones largas como secuencia de pasos con compensaciones. Texto vía OCR.",
+  "temas": [
+   "orquestacion-hitl"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/01-openai-practical-guide-to-building-agents.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Guía",
   "titulo": "01_OpenAI_Practical_Guide_to_Building_Agents",
   "origen": "clase9/01_OpenAI_Practical_Guide_to_Building_Agents.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía práctica de OpenAI para construir agentes: cuándo usarlos, modelos, tools, instrucciones, orquestación y guardrails.",
+  "temas": [
+   "agentes-tools",
+   "multiagente",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/02-openai-function-calling.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Documentación",
   "titulo": "02_OpenAI_Function_Calling",
   "origen": "clase9/02_OpenAI_Function_Calling.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Function calling de OpenAI: definir tools con JSON Schema, ejecutar llamadas y devolver resultados.",
+  "temas": [
+   "agentes-tools",
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/03-anthropic-writing-effective-tools.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Artículo",
   "titulo": "03_Anthropic_Writing_Effective_Tools",
   "origen": "clase9/03_Anthropic_Writing_Effective_Tools.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Anthropic: cómo diseñar, evaluar y optimizar tools para agentes (namespacing, respuestas, eficiencia de tokens). Texto vía OCR.",
+  "temas": [
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/04-react-paper.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "04_ReAct_Paper",
   "origen": "clase9/04_ReAct_Paper.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "ReAct: intercalar razonamiento y acciones con herramientas en un ciclo pensamiento-acción-observación.",
+  "temas": [
+   "agentes-tools",
+   "prompting-razonamiento"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/05-owasp-ai-agent-security.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Estándar",
   "titulo": "05_OWASP_AI_Agent_Security",
   "origen": "clase9/05_OWASP_AI_Agent_Security.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "OWASP AI Agent Security Cheat Sheet: riesgos y controles para agentes (tools, memoria, permisos, datos). Texto vía OCR.",
+  "temas": [
+   "seguridad-guardrails",
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
   "archivo": "clase-09/06-toolformer-paper.md",
   "clase": "09",
-  "tipo": "",
+  "tipo": "Paper",
   "titulo": "06_Toolformer_Paper",
   "origen": "clase9/06_Toolformer_Paper.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Toolformer: un LM aprende solo cuándo y cómo llamar APIs externas.",
+  "temas": [
+   "agentes-tools"
+  ],
   "tambien_en": []
  },
  {
@@ -1279,7 +1577,7 @@
   "tipo": "Programa",
   "titulo": "TFI_AI_Agent_Developer_ITBA_Instrucciones_Entrega",
   "origen": "resumen de clases .md/TFI_AI_Agent_Developer_ITBA_Instrucciones_Entrega.md",
-  "descripcion": "",
+  "descripcion": "Instrucciones y formato de entrega, evaluación y defensa del Trabajo Final Integrador.",
   "temas": [],
   "tambien_en": []
  },
@@ -1289,8 +1587,10 @@
   "tipo": "Resumen",
   "titulo": "clase 1",
   "origen": "resumen de clases .md/clase 1.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de las fuentes de la clase 1: Transformers, atención, interpretabilidad, scaling laws y alucinaciones.",
+  "temas": [
+   "fundamentos-llm"
+  ],
   "tambien_en": []
  },
  {
@@ -1299,8 +1599,10 @@
   "tipo": "Resumen",
   "titulo": "clase 10 resumen_documentos_agentes",
   "origen": "resumen de clases .md/clase 10 resumen_documentos_agentes.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 10: Generative Agents, MemGPT, LongMemEval, lost in the middle y Agent Skills.",
+  "temas": [
+   "memoria-contexto"
+  ],
   "tambien_en": []
  },
  {
@@ -1309,8 +1611,11 @@
   "tipo": "Resumen",
   "titulo": "clase 11 supervision_ia",
   "origen": "resumen de clases .md/clase 11 supervision_ia.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 11: human-in-the-loop, permisos, loopjacking, LangGraph, statecharts, sagas e idempotencia.",
+  "temas": [
+   "orquestacion-hitl",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
@@ -1319,8 +1624,10 @@
   "tipo": "Resumen",
   "titulo": "clase 12 - resumen_marco_multiagente",
   "origen": "resumen de clases .md/clase 12 - resumen_marco_multiagente.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 12: AutoGen, MetaGPT, Magentic-One, debate multiagente, Mixture-of-Agents y por qué fallan.",
+  "temas": [
+   "multiagente"
+  ],
   "tambien_en": []
  },
  {
@@ -1329,8 +1636,10 @@
   "tipo": "Resumen",
   "titulo": "clase 14  resumen-arquitectura-y-protocolos-web",
   "origen": "resumen de clases .md/clase 14  resumen-arquitectura-y-protocolos-web.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 14: arquitectura hexagonal, FastAPI, Streamlit, Docker, HTTP/RFCs y seguridad de APIs.",
+  "temas": [
+   "despliegue-apis"
+  ],
   "tambien_en": []
  },
  {
@@ -1339,8 +1648,11 @@
   "tipo": "Resumen",
   "titulo": "clase 2 resumen-documentos",
   "origen": "resumen de clases .md/clase 2 resumen-documentos.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 2: CoT, Tree of Thoughts, Constitutional AI, guardrails, OWASP agéntico y asyncio/Pydantic.",
+  "temas": [
+   "prompting-razonamiento",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
@@ -1349,8 +1661,10 @@
   "tipo": "Resumen",
   "titulo": "clase 3 resumen_documentos",
   "origen": "resumen de clases .md/clase 3 resumen_documentos.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 3: 12-Factor App, asyncio, SDKs de Anthropic/Gemini, dotenv, conteo de tokens y VS Code.",
+  "temas": [
+   "python-apis-entorno"
+  ],
   "tambien_en": []
  },
  {
@@ -1359,8 +1673,10 @@
   "tipo": "Resumen",
   "titulo": "clase 4 resumen-documentos",
   "origen": "resumen de clases .md/clase 4 resumen-documentos.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 4: Ollama y modelos locales, cuantización GGUF, Hugging Face, pgai y neuro-san.",
+  "temas": [
+   "modelos-locales"
+  ],
   "tambien_en": []
  },
  {
@@ -1369,8 +1685,11 @@
   "tipo": "Resumen",
   "titulo": "clase 9 resumen-agentes-ia",
   "origen": "resumen de clases .md/clase 9 resumen-agentes-ia.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de la clase 9: diseño de agentes, function calling, herramientas efectivas, ReAct, Toolformer y seguridad.",
+  "temas": [
+   "agentes-tools",
+   "seguridad-guardrails"
+  ],
   "tambien_en": []
  },
  {
@@ -1379,8 +1698,11 @@
   "tipo": "Guía de clase",
   "titulo": "clase15",
   "origen": "resumen de clases .md/clase15.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Guía oficial de la clase 15: testing, evals, observabilidad con Langfuse, quality gates y gobierno de agentes.",
+  "temas": [
+   "despliegue-apis",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": []
  },
  {
@@ -1389,8 +1711,11 @@
   "tipo": "Resumen",
   "titulo": "clases 5 y 6 resumen-infraestructura-vectorial",
   "origen": "resumen de clases .md/clases 5 y 6 resumen-infraestructura-vectorial.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de las clases 5 y 6: embeddings, vector stores (Chroma, FAISS, Qdrant, etc.), chunking y evaluación del retriever.",
+  "temas": [
+   "embeddings-vectorstores",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": [
    "06"
   ]
@@ -1401,8 +1726,11 @@
   "tipo": "Resumen",
   "titulo": "clases 7 y 8 resumen_conceptos_rag",
   "origen": "resumen de clases .md/clases 7 y 8 resumen_conceptos_rag.md",
-  "descripcion": "",
-  "temas": [],
+  "descripcion": "Síntesis de las clases 7 y 8: RAG, lost in the middle, re-ranking, búsqueda híbrida, RRF, Self-RAG, CRAG y Adaptive-RAG.",
+  "temas": [
+   "rag-basico",
+   "rag-avanzado-evaluacion"
+  ],
   "tambien_en": [
    "08"
   ]
@@ -1413,7 +1741,7 @@
   "tipo": "Programa",
   "titulo": "programa - Syllabus 2026 - Desarrollador de Agentes de IA",
   "origen": "resumen de clases .md/programa - Syllabus 2026 - Desarrollador de Agentes de IA.md",
-  "descripcion": "",
+  "descripcion": "Syllabus 2026 de la certificación: objetivos, 8 módulos, bibliografía y requisitos de aprobación.",
   "temas": [],
   "tambien_en": []
  },
@@ -1423,7 +1751,7 @@
   "tipo": "Programa",
   "titulo": "programa_pautas_tfi",
   "origen": "resumen de clases .md/programa_pautas_tfi.md",
-  "descripcion": "",
+  "descripcion": "Pautas del TFI y resumen del programa: estructura curricular, módulos y criterios.",
   "temas": [],
   "tambien_en": []
  }
